@@ -55,7 +55,7 @@ O projeto está organizado em classes com responsabilidades específicas:
 **1. Clone o repositório:**
 
 ```bash
-git clone (https://github.com/CaioCusto/Hospital_LPOO.git)
+git clone https://github.com/CaioCusto/Hospital_LPOO.git
 ```
 
 **2. Entre na pasta do projeto:**

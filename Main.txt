@@ -1,0 +1,39 @@
+public class Main {
+    public static void main(String[] args) {
+
+        ListaEncadeada lista1 = new ListaEncadeada();
+        lista1.inserirNoFim(10);
+        lista1.inserirNoFim(20);
+        lista1.inserirNoFim(30);
+
+        ListaEncadeada lista2 = new ListaEncadeada();
+        lista2.inserirNoFim(40);
+        lista2.inserirNoFim(50);
+        lista2.inserirNoFim(60);
+
+        System.out.print("Lista 1: ");
+        lista1.exibirLista();
+        System.out.print("Lista 2: ");
+        lista2.exibirLista();
+
+        lista1.concatena(lista2);
+        System.out.print("Lista concatenada: ");
+        lista1.exibirLista();
+
+        ListaEncadeada listaSeparada = lista1.separa(30);
+        
+        System.out.print("Lista 1: ");
+        lista1.exibirLista();
+        System.out.print("Lista Separada: ");
+        listaSeparada.exibirLista();
+
+        ListaEncadeada listaIntercalada = lista1.merge(listaSeparada);
+        System.out.print("Lista Intercalada: ");
+        listaIntercalada.exibirLista();
+
+        listaIntercalada.inverter();
+        System.out.print("Lista Invertida: ");
+        listaIntercalada.exibirLista();
+        
+    }
+}
